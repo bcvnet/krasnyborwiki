@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/content/index/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/content/index/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 [[content/Удмуртская правда о Екатерине Гоголевой из Нового Пьяного Бора (Красного Бора)\|Удмуртская правда о Екатерине Гоголевой из Нового Пьяного Бора (Красного Бора)]]
